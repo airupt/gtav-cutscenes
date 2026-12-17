@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GTA V Cutscenes</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <aside>
+      <input id="q" type="search" placeholder="Search cutscene or model" autocomplete="off" spellcheck="false" />
+      <div id="count">Loading</div>
+      <div id="list"></div>
+    </aside>
+    <main>
+      <div id="view"></div>
+      <div id="note"></div>
+      <section id="cast" hidden></section>
+      <section id="bar" hidden>
+        <div id="names">
+          <button id="name" class="copy" type="button" title="Copy cutscene name"></button>
+          <span id="meta"></span>
+          <button id="lua" type="button" title="Copy RequestCutscene line">Lua</button>
+        </div>
+        <div id="controls">
+          <button id="play" type="button" title="Play or pause"></button>
+          <input id="time" type="range" min="0" max="1" step="0.0001" value="0" />
+          <span id="clock">0:00 / 0:00</span>
+          <button id="camera" type="button" title="Switch between the cutscene camera and a free camera">Free camera</button>
+        </div>
+      </section>
+    </main>
+    <div id="toast"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/
+stage/
+export/bin/
+export/obj/
+.wrangler/
+.env.local
+.DS_Store
+raw/
+*.log
